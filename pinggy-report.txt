@@ -1,7 +1,6 @@
-===== PINGGY TCP TUNNEL =====
+===== PINGGY RESPONSE =====
 nohup: ignoring input
-Warning: Permanently added '[free.pinggy.io]:443' (RSA) to the list of known hosts.
-Allocated port 7 for remote forward to 127.0.0.1:2222
-
-===== PROCESS =====
-27755 ssh -p 443 -N -o StrictHostKeyChecking=accept-new -o ExitOnForwardFailure=yes -o ServerAliveInterval=30 -o ServerAliveCountMax=3 -R0:127.0.0.1:2222 tcp@free.pinggy.io
+Allocated port 6 for remote forward to 127.0.0.1:2222
+You are not authenticated.
+Your tunnel will expire in 60 minutes. Upgrade to Pinggy Pro to get unrestricted tunnels. https://dashboard.pinggy.io
+tcp://fbvzp-20-192-21-50.run.pinggy-free.link:35963
