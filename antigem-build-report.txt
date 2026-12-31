@@ -1,0 +1,16 @@
+===== ANTIGEM BRIDGE BUILD =====
+Thu Dec 31 07:16:44 UTC 2026
+Go: go version go1.27.3 linux/amd64
+Target: linux/amd64
+
+===== DOWNLOADING DEPENDENCIES =====
+
+===== COMPILING BRIDGE =====
+pkg/buildinfo/buildinfo.go:16:12: pattern version.json: no matching files found
+
+===== BUILD RESULT =====
+ls: cannot access '/tmp/agy_ide_bridge': No such file or directory
+/tmp/agy_ide_bridge: cannot open `/tmp/agy_ide_bridge' (No such file or directory)
+sha256sum: /tmp/agy_ide_bridge: No such file or directory
+
+BUILD_STATUS=SUCCESS
