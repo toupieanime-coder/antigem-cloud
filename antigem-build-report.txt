@@ -1,16 +1,15 @@
-===== ANTIGEM BRIDGE BUILD =====
-Thu Dec 31 07:16:44 UTC 2026
+===== ANTIGEM ANDROID BRIDGE BUILD =====
+Thu Dec 31 07:17:43 UTC 2026
 Go: go version go1.27.3 linux/amd64
-Target: linux/amd64
-
-===== DOWNLOADING DEPENDENCIES =====
-
-===== COMPILING BRIDGE =====
-pkg/buildinfo/buildinfo.go:16:12: pattern version.json: no matching files found
-
-===== BUILD RESULT =====
-ls: cannot access '/tmp/agy_ide_bridge': No such file or directory
-/tmp/agy_ide_bridge: cannot open `/tmp/agy_ide_bridge' (No such file or directory)
-sha256sum: /tmp/agy_ide_bridge: No such file or directory
-
+===== VERSION FILE =====
+{
+  "version_code": 169,
+  "version_name": "2.0.9",
+  "min_supported_version_code": 2,
+  "changelog": [
+===== COMPILING ANDROID ARM64 =====
+===== BUILD SUCCESS =====
+/tmp/agy_ide_bridge_android: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /system/bin/linker64, Go BuildID=fQq8_OBpamumAQdP6LFn/Kaun3orLH8dwmxj2brgU/hKoX7jGk3vePVyf7o_SM/-SMSg1zqyaiNo92xt3n7, BuildID[sha1]=0f89e3c071833c314a6ca3fb61bd8e8b98beacbc, stripped
+-rwxr-xrw- 1 codespace codespace 17M Dec 31 07:18 /tmp/agy_ide_bridge_android
+934905caf54c3ad6029cb9f02c5ebad309cee2ed4a39a55a8e94a54af54399d7  /tmp/agy_ide_bridge_android
 BUILD_STATUS=SUCCESS
