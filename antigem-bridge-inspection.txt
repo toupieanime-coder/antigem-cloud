@@ -1,0 +1,217 @@
+]633;E;echo "===== ANTIGEM BRIDGE INSPECTION =====";ade3bdaf-4a3e-4685-8364-a90d7bc300b6]633;C===== ANTIGEM BRIDGE INSPECTION =====
+Thu Dec 31 07:12:01 UTC 2026
+
+===== SOURCE STATUS =====
+cb4fa31 Add AntiGem bridge inspection report
+
+===== BRIDGE DIRECTORY =====
+total 64
+drwxrwxrwx+  3 codespace codespace  4096 Dec 31 07:11 .
+drwxrwxrwx+ 19 codespace codespace  4096 Dec 31 07:11 ..
+-rw-rw-rw-   1 codespace codespace   665 Dec 31 07:11 go.mod
+-rw-rw-rw-   1 codespace codespace  4960 Dec 31 07:11 go.sum
+-rw-rw-rw-   1 codespace codespace 37123 Dec 31 07:11 main.go
+drwxrwxrwx+ 30 codespace codespace  4096 Dec 31 07:11 pkg
+
+===== GO MODULE =====
+module gemini-server
+
+go 1.26.12
+
+require (
+	github.com/creack/pty v1.1.24
+	github.com/google/uuid v1.6.0
+	github.com/gorilla/websocket v1.5.3
+	github.com/klauspost/compress v1.20.5
+	golang.org/x/net v0.65.0
+	golang.org/x/sys v0.51.0
+	modernc.org/sqlite v1.60.1
+)
+
+require (
+	github.com/dustin/go-humanize v1.0.1 // indirect
+	github.com/mattn/go-isatty v0.0.24 // indirect
+	github.com/ncruces/go-strftime v1.0.0 // indirect
+	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
+	golang.org/x/text v0.45.0 // indirect
+	modernc.org/libc v1.77.1 // indirect
+	modernc.org/mathutil v1.7.1 // indirect
+	modernc.org/memory v1.12.1 // indirect
+)
+
+===== README =====
+
+===== GO SOURCE FILES =====
+/workspaces/antigem-source/agy_ide_bridge/main.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/cliutil/uninstall.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/cliutil/uninstall_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/git/service.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/git/service_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/transcript/parser.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/runlog/runlog.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/telemetry_proxy.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/terminate_windows.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/agy_linux_build.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/manager.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/webproxy.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/webproxy_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/terminate_unix.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/hub/telemetry_proxy_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/plugins.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/attention.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/transcript_preview.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/dsh_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/providers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/manager.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/runtime.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/freespace_unix.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/sessions.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/transcript_preview_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/profile.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/approvals.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/config.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/install.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/freespace_other.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/dsh/handlers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/models/types.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/models/git_types.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/security/guard_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/security/mmap_unix.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/security/mmap_other.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/security/patch_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/security/security.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/ws/hub.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/history_reliability_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/history.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/history_stream.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/blocks.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/memory_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/context.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/history_state.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/http.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/memory/store.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/preview/preview.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/checkpoint/checkpoint_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/checkpoint/snapshot.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/checkpoint/cleanup.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/checkpoint/git.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/checkpoint/http.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/checkpoint/store.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/mcp_toggle_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/history_tail_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/history_media.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/attention.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/crew.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/providers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/attachments.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/control.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/uninstall.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/manager.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/turns_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/providers_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/voice.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/history_preview_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/uninstall_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/crew_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/transcripts.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/config_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/archive.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/subagents.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/mcp_device_id_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/native_install.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/subagents_by_session.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/account.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/rewind.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/config.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/history_preview.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/history_media_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/handlers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/models_fetch.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/subagents_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/attention_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/claude/mcp_device_id.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/progress.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/community.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/drafts.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/repo.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/plugins_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/package.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/skills.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/manager.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/agentskills_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/details_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/agentskills.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/details.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/approvals.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/plugins/http.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/scanner/scanner.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/buildinfo/buildinfo.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/messages_preview_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/attention.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/crew.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/providers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/messages_preview.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/manager.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/providers_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/uninstall_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/capabilities_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/auth.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/install.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/opencode/capabilities.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/localllm/download.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/localllm/localllm.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/config/config.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/androidcerts/doc.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/androidcerts/certs_android.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/androiddns/doc.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/androiddns/dns_android.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_cli.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/fs_site.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_memory.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_accounts.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_step.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_step_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/fs_explorer_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/fs_explorer.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/fs_space_other.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_accounts_watch_linux.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/ide_tree_read_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/git_handlers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/fs_space_unix.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/debug_report.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/restore_limits_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_cli_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_diag.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/debug_report_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/remote_handlers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/handlers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/handlers/agy_accounts_watch_other.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/term/term.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/term/term_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/term/pty_unix.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/term/pty_windows.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/nativehost/socket_windows.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/nativehost/nativehost_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/nativehost/socket_unix.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/nativehost/nativehost.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/procgroup/procgroup_windows.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/procgroup/doc.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/procgroup/procgroup_unix.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/relocate/rewrite.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/relocate/relocate_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/relocate/relocate.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/relocate/deb.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/attention/attention.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/attention/attention_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/attention.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/providers.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/turns_preview.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/manager.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/turns_preview_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/providers_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/uninstall_test.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/turnmeta.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/install.go
+/workspaces/antigem-source/agy_ide_bridge/pkg/codex/handlers.go
+
+===== BUILD CONFIGURATION =====
