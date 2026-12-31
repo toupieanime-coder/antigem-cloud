@@ -1,60 +1,9 @@
-./user_docs/01-getting-started-and-onboarding.md:38:- **Antigravity**: *"Google's coding agent through the agy hub: Gemini and Claude models on your Google plan."*
-./user_docs/02-chat-and-ai-conversations.md:19:   - **Antigravity Disconnected**: Displays at the top if the connection to the AGY Hub is lost, alongside an automatic reconnection indicator (*"Connecting to Antigravity..."*).
-./user_docs/13-settings-reference.md:92:*Subtitle: "Configure AGY Hub and IDE Bridge endpoints"*
-./user_docs/13-settings-reference.md:105:  - **AGY Hub address**: e.g., `http://127.0.0.1:50051` or `https://hub.example.com`.
-./user_docs/13-settings-reference.md:109:- **Proxy access header (second layer)**:
-./user_docs/13-settings-reference.md:122:  - Custom paths for IDE Bridge, AGY Hub, Claude Code, and OpenCode binaries.
-./user_docs/13-settings-reference.md:205:  - Alert dialog: **"Stop the server first"** (*"The AGY IDE Bridge and Hub server must be offline before running '<action>'. Would you like to stop the server now?"*) with buttons **Stop server** and **Cancel**.
-./user_docs/13-settings-reference.md:275:- **Error State**: If the daemon is unreachable, displays *"Unable to Load Permissions from AGY Hub"* (*"RPC connection failed"*) with button **Retry Connection**.
-./user_docs/13-settings-reference.md:301:  - Empty State: *"No workspace projects registered yet on AGY Hub."*.
-./user_docs/13-settings-reference.md:389:    - **AgyGrpc Hub:**: Live streams, active RPCs, queue depth, and connection pool state (`Run=... | Q=... | Pool=... (... idle)`).
-./user_docs/12-server-mode-and-remote-access.md:47:- **AGY Hub address**:
-./user_docs/12-server-mode-and-remote-access.md:56:  - **"Test Hub" Button**: Probes the AGY Hub gRPC endpoint and displays the response latency or error message.
-./user_docs/12-server-mode-and-remote-access.md:104:## 🛡️ 6. Security: Tokens & Proxy Access Headers
-./user_docs/12-server-mode-and-remote-access.md:116:### Layer 2: Proxy Access Header (Second Layer)
-./user_docs/12-server-mode-and-remote-access.md:129:AntiGem opens `127.0.0.1:8767` on the server so the agents there can use this phone's tools (browser, Android, notes…). It asks sshd for the server's loopback only, but with `GatewayPorts yes` in `/etc/ssh/sshd_config` sshd opens it on every network interface, and anyone who can reach the server can try it (only the phone tools key stays in the way). Keep `GatewayPorts no` (the default) or `clientspecified`. When sshd opens it to the network anyway, the forwards list shows a warning.
-./user_docs/12-server-mode-and-remote-access.md:162:- **What to check**: Check the addresses entered in **IDE Bridge address** and **AGY Hub address**.
-./user_docs/index.md:173:- 🛡️ 6. Security: Tokens & Proxy Access Headers
-./user_docs/14-troubleshooting-and-diagnostics.md:109:  - **AgyGrpc Hub:**: Live streams, active RPCs, queue depth, and connection pool state (`Run=... | Q=... | Pool=... (... idle)`).
-./user_docs/00-feature-coverage.md:22:| `12-server-mode-and-remote-access.md` | Server Mode & Remote Access | `ui/settings/ServersSettingsScreen.kt` | Three server modes (This phone, Server, SSH tunnel), saved server profiles (LOCAL/SERVER/SSH TUNNEL badges, load feedback, discard changes), host/port configs, SSH credentials, port forwards, secret token (12-char label, framed header, copy toast), proxy access header, and server control & logs. |
-./user_docs/00-feature-coverage.md:64:| `SERVERS` | **Servers & Connectivity** (*"Configure AGY Hub and IDE Bridge endpoints"*) | Always visible | [12-server-mode-and-remote-access.md](12-server-mode-and-remote-access.md) | Whole document & Section 2 |
-./oops.md:191:    - Add a bridge endpoint (e.g. `POST /api/memory/sync-agy`) where the phone sends only `{chat_id, title, project, history}` (~200 bytes) and `agy_ide_bridge` streams `GetCascadeTrajectorySteps` directly from `127.0.0.1:<hubPort>` (like `agy_ide_bridge/pkg/handlers/agy_step.go` does) extracting only user/assistant text—**0 MB on Android Java heap** even for 5,000-step AGY chats (with fallback to Option A on older bridges).
-./oops.md:224:  - `initial_generator_metadatas_page_bounds` / `initial_executor_metadatas_page_bounds` have not been phone-tested across all `agy` daemon versions yet -> **must** keep fallback if hub rejects or returns incomplete frame.
-./netcap/internal/mcp/tools.go:232:			Desc: "Hosts list (DNS override, like /etc/hosts): the captured apps' DNS answers a listed name with your IP (A for IPv4, AAAA for IPv6), and the proxy port connects there; TLS names and Host headers stay the same, flows get the flag hosts. " +
-./README.md:165:│              agy_ide_bridge (Go)               │   │   Antigravity hub   │
-./README.md:166:│      Git · files · plugins · agent relays      ├──►│      agy --hub      │
-./proto_generator/protos/LanguageServerService.proto:2895:  MODEL_PLACEHOLDER_M237 = 1237;
-./proto_generator/protos/LanguageServerService.proto:3895:  MODEL_PLACEHOLDER_M1237 = 2237;
-./proto_generator/protos/LanguageServerService.proto:17312:// origin: .exa.remote_agent_proxy_pb.SandboxHttpHeader
-./proto_generator/proto_filters/Voice.proto.filter:1:# Voice.proto has no RPCs (it is the agy hub's /voice/ws WebSocket protocol): an empty filter copies it whole.
-./agy_ide_bridge/main.go:47:	fmt.Println(`antiGem Go IDE Server & AGY Hub Supervisor
-./agy_ide_bridge/main.go:62:  --no-proxy-headers        Never take the client address from X-Forwarded-For (for the phone: no reverse proxy there)
-./agy_ide_bridge/main.go:63:  -f, --force, --f          Force start AGY Hub automatically without prompting
-./agy_ide_bridge/main.go:66:  --hub-port <port>         Port for the AGY Hub RPC server (default: 1235)
-./agy_ide_bridge/main.go:69:  --no-hub                  Skip launching AGY Hub (run IDE server only)
-./agy_ide_bridge/main.go:74:  --no-agy-patch            Never patch the agy binary (desktop): the hub keeps the standard x-codeium-csrf-token header
-./agy_ide_bridge/main.go:75:  --no-telemetry            Block AGY hub Clearcut uploads through an authenticated loopback proxy
-./agy_ide_bridge/main.go:226:		case arg == "--no-proxy-headers":
-./agy_ide_bridge/main.go:227:			security.TrustProxyHeaders = false
-./agy_ide_bridge/main.go:369:	resolvedAgyBin, err := hub.ResolveAgyBinaryInteractive(customAgyBin, forceStart || skipHub)
-./agy_ide_bridge/main.go:373:		resolvedAgyBin = hub.ExpandAgyPath(customAgyBin)
-./agy_ide_bridge/main.go:375:			fmt.Printf(" \033[33m[!] agy is not installed at %s yet: the AGY Hub starts once it is installed.\033[0m\n", resolvedAgyBin)
-./agy_ide_bridge/main.go:393:	fmt.Println("\033[1;32m  ⚡ antiGem Go IDE Server & AGY Hub Supervisor\033[0m")
-./agy_ide_bridge/main.go:410:	agyWeb := hub.NewWebProxy(hub.DefaultWebProxyDir())
-./agy_ide_bridge/main.go:579:	mux.HandleFunc("/api/agy/hub/diag", h.AgyHubDiagHandler)
-./agy_ide_bridge/main.go:580:	// browser access to agy's own web UI through a cookie-guarded proxy (pkg/hub/webproxy.go)
-./agy_ide_bridge/main.go:853:	// Determine if AGY Hub should be started
-./agy_ide_bridge/main.go:857:			fmt.Println(" \033[33m⚡ Force flag (-f) detected: auto-starting AGY Hub...\033[0m")
-./agy_ide_bridge/main.go:861:			fmt.Print(" \033[1;33m? Do you want to start AGY Hub server (port " + hubPort + ")? [Y/n]: \033[0m")
-./agy_ide_bridge/main.go:869:					fmt.Println(" \033[90mℹ Skipping AGY Hub. Running IDE Server only.\033[0m")
-./agy_ide_bridge/main.go:889:	agyWeb.Attach(hubMgr)
-./agy_ide_bridge/main.go:906:			fmt.Printf(" \033[31m[!] Warning starting AGY Hub:\033[0m %v\n", err)
-./agy_ide_bridge/main.go:917:	// 2. Stop Claude Code sessions, then the AGY Hub process group and continuous background monitor
-./agy_ide_bridge/pkg/hub/manager.go:42:// While agy is not installed (HubManager.agyMissing) the monitor looks for agy every agyMissingCheckInterval and, every
-./agy_ide_bridge/pkg/hub/manager.go:43:// agyMissingProbeEvery checks, at the hub port too (a hub someone started by hand). A new agy is started only once its
-./agy_ide_bridge/pkg/hub/manager.go:55:// HubManager supervises the background `agy --hub` process on port 1235.
-./agy_ide_bridge/pkg/hub/manager.go:57:	// NoPatch (--no-agy-patch): leave the agy binary untouched (desktop / VS Code). The hub then keeps agy's standard
-./agy_ide_bridge/pkg/hub/manager.go:195:// ExpandAgyPath turns a configured agy path (`~/...`, relative) into the absolute path the hub uses, whether or not
-./agy_ide_bridge/pkg/hub/manager.go:220:// OnlyOwnHub (desktop, --no-agy-patch): a hub that ignores SIGTERM is ended through its own process group only, never
-./agy_ide_bridge/pkg/hub/manager.go:221:// by matching every `agy --hub` on the machine (the user's own agy, or a phone's server-mode bridge, may run one).
-./agy_ide_bridge/pkg/hub/manager.go:262:// NewHubManager initializes a supervisor for AGY Hub.
+./antigem-bridge-inspection.txt:52:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/telemetry_proxy.go
+./antigem-bridge-inspection.txt:53:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/terminate_windows.go
+./antigem-bridge-inspection.txt:54:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/agy_linux_build.go
+./antigem-bridge-inspection.txt:55:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/manager.go
+./antigem-bridge-inspection.txt:56:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/webproxy.go
+./antigem-bridge-inspection.txt:57:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/webproxy_test.go
+./antigem-bridge-inspection.txt:58:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/terminate_unix.go
+./antigem-bridge-inspection.txt:59:/workspaces/antigem-source/agy_ide_bridge/pkg/hub/telemetry_proxy_test.go
+./antigem-bridge-inspection.txt:83:/workspaces/antigem-source/agy_ide_bridge/pkg/ws/hub.go
